@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.R7ViewModel" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#5E35B1</item>
+    </style>
+</resources>
