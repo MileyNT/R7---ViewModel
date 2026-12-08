@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AndroidManifest.xml
+     Proyecto: R7 - ViewModel
+     Copiar este contenido en app/src/main/AndroidManifest.xml del
+     proyecto creado en Android Studio. Es el manifiesto estandar
+     que genera la plantilla "Empty Activity"; aqui solo se registra
+     MainActivity como actividad principal y lanzadora. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="R7 - ViewModel"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.R7ViewModel"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="R7 - ViewModel"
+            android:theme="@style/Theme.R7ViewModel">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
